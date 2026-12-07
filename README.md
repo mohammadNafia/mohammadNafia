@@ -9,4 +9,4 @@ First place in 5 hackathons
 
 React · Svelte · ASP.NET Core · Python
 
-[Portfolio](https://mohammednafia.com) · [LinkedIn](رابطك) · [Email](إيميلك)
+[Portfolio](https://mohammednafia.com)
